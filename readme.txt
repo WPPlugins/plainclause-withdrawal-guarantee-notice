@@ -1,14 +1,14 @@
-=== Plainclause Withdrawal & Guarantee Notice ===
+=== Plainclause EU Withdrawal Button & Legal Guarantee Notice for WooCommerce ===
 Contributors: plainclause
-Tags: withdrawal button, right of withdrawal, legal guarantee, eu, woocommerce
+Tags: withdrawal button, eu withdrawal, right of withdrawal, legal guarantee, guarantee notice
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-EU online withdrawal button with "confirm withdrawal" step and acknowledgement email, plus the EU legal guarantee notice, for WooCommerce.
+EU withdrawal button for WooCommerce with a confirm step and acknowledgement email, plus the official EU legal guarantee notice.
 
 == Description ==
 
@@ -18,6 +18,16 @@ Two EU consumer-law changes now apply to most online shops that sell to consumer
 * **Harmonised notice on the legal guarantee of conformity** (Directive (EU) 2024/825 and Commission Implementing Regulation (EU) 2025/1960, applicable from 27 September 2026). Traders inform consumers about the legal guarantee with an official notice that must not be edited.
 
 This plugin adds both to WooCommerce, with no external services and no tracking.
+
+The button goes by different names across the EU: *Widerrufsbutton* (German), *bouton de rétractation* (French), *herroepingsknop* (Dutch), *botón de desistimiento* (Spanish), *pulsante di recesso* (Italian). The labels are editable, so you can use the wording your country prescribes.
+
+= Why this one =
+
+* **Both new EU duties in one plugin.** The withdrawal function (from 19 June 2026) and the legal guarantee notice (from 27 September 2026), set up on one settings tab.
+* **The two-step flow the directive describes.** Statement form, then a separate "Confirm withdrawal" step, then an acknowledgement email with the date and time of submission.
+* **A typo never blocks a withdrawal.** Statements are always accepted and recorded; unmatched order numbers or emails are flagged for you instead of rejected.
+* **A record you can show.** Every statement is logged under WooCommerce > Withdrawals and added to the order as a note.
+* **Private by design.** No external services, no tracking, no data leaves your site.
 
 = Withdrawal function =
 
@@ -73,21 +83,28 @@ Yes. All texts are translatable, and the button and confirmation labels can be c
 
 No. It makes no external requests. Statements are stored in your WordPress database.
 
+= Does it work with block themes and the checkout block? =
+
+Yes. It is tested with a block theme (Twenty Twenty-Five) and the checkout block, and it also uses the standard WooCommerce hooks that classic themes use. Both the button and the notice can be placed anywhere with a shortcode.
+
 = Why do I have to upload the notice image myself? =
 
 The notice is an official image published by the European Union that must not be edited. You choose the language version that fits your shop.
 
 == Screenshots ==
 
-1. The withdrawal statement form.
-2. The "Confirm withdrawal" step.
-3. The receipt shown after confirmation.
-4. Withdrawal statements under WooCommerce > Withdrawals.
-5. Settings.
-6. The legal guarantee notice on a product page (thumbnail mode).
-7. The full notice opens in one click.
+1. Step 1: the withdrawal statement form. Logged-in customers pick their order; guests type the order number.
+2. Step 2: the separate "Confirm withdrawal" step.
+3. The receipt shown after confirmation. The same details go out by email immediately.
+4. Every statement is logged under WooCommerce > Withdrawals, with a "Mark processed" action.
+5. Settings: labels, withdrawal period, where the button appears, and the guarantee notice.
+6. The EU legal guarantee notice on a product page, as a thumbnail.
+7. The full official notice opens in one click.
 
 == Changelog ==
+
+= 1.0.3 =
+* Listing update: clearer name and description, and a live preview on WordPress.org. No code changes.
 
 = 1.0.2 =
 * Added a link to the optional Pro add-on (Plugins screen and notice settings). No other changes.
