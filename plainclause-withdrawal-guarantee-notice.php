@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Plainclause Withdrawal & Guarantee Notice
  * Description:       Adds the online withdrawal function ("withdraw from contract here" + "confirm withdrawal" with an acknowledgement email) and displays the EU harmonised legal guarantee notice in your WooCommerce store.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -18,7 +18,9 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'EWBGN_VERSION', '1.0.1' );
+define( 'EWBGN_VERSION', '1.0.2' );
+// Freemius checkout for the optional Pro add-on (Freemius is the seller).
+define( 'EWBGN_PRO_CHECKOUT', 'https://checkout.freemius.com/plugin/42813/plan/74520/' );
 define( 'EWBGN_FILE', __FILE__ );
 define( 'EWBGN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'EWBGN_URL', plugin_dir_url( __FILE__ ) );

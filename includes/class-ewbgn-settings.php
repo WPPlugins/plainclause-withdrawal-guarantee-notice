@@ -126,6 +126,18 @@ class EWBGN_Settings {
 	}
 
 	/**
+	 * One-line pointer to the optional Pro add-on (hidden once Pro is installed).
+	 *
+	 * @return string
+	 */
+	public static function pro_hint() {
+		if ( function_exists( 'ewbgn_pro_is_active' ) ) {
+			return '';
+		}
+		return ' <a href="' . esc_url( EWBGN_PRO_CHECKOUT ) . '" target="_blank" rel="noopener">' . esc_html__( 'Optional Pro add-on: all 24 official notices included, shown in each visitor\'s language.', 'plainclause-withdrawal-guarantee-notice' ) . '</a>';
+	}
+
+	/**
 	 * Settings fields.
 	 *
 	 * @return array
@@ -231,7 +243,7 @@ class EWBGN_Settings {
 			array(
 				'title' => __( 'Harmonised notice on the legal guarantee', 'plainclause-withdrawal-guarantee-notice' ),
 				'type'  => 'title',
-				'desc'  => __( 'Since 27 September 2026 traders must inform consumers about the legal guarantee of conformity using the harmonised notice set out in Annex I of Commission Implementing Regulation (EU) 2025/1960. The notice must not be edited and must be shown in colour online. Save the official image for your language from the links below, upload it to the Media Library and select it here.', 'plainclause-withdrawal-guarantee-notice' ),
+				'desc'  => __( 'Since 27 September 2026 traders must inform consumers about the legal guarantee of conformity using the harmonised notice set out in Annex I of Commission Implementing Regulation (EU) 2025/1960. The notice must not be edited and must be shown in colour online. Save the official image for your language from the links below, upload it to the Media Library and select it here.', 'plainclause-withdrawal-guarantee-notice' ) . self::pro_hint(),
 				'id'    => 'ewbgn_notice_section',
 			),
 			array(

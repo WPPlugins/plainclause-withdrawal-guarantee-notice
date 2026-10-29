@@ -4,7 +4,7 @@ Tags: withdrawal button, right of withdrawal, legal guarantee, eu, woocommerce
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -35,6 +35,10 @@ This plugin adds both to WooCommerce, with no external services and no tracking.
 * Shows the official notice image you select on product pages, the cart, the checkout or as a footer link, or anywhere with `[ewbgn_guarantee_notice]`.
 * Display as a thumbnail or text link that opens the full notice in one click, or as the full notice.
 * Links to the official EUR-Lex language versions of the notice so you can pick the right language.
+
+= Pro add-on (optional) =
+
+A separate paid add-on, sold through Freemius, bundles the 24 official notice images and shows each visitor the notice in their language, and adds CSV export of withdrawal statements. Everything in this plugin works without it.
 
 = Important =
 
@@ -84,6 +88,9 @@ The notice is an official image published by the European Union that must not be
 7. The full notice opens in one click.
 
 == Changelog ==
+
+= 1.0.2 =
+* Added a link to the optional Pro add-on (Plugins screen and notice settings). No other changes.
 
 = 1.0.1 =
 * Fix: the guarantee notice could appear twice on product pages in block themes.

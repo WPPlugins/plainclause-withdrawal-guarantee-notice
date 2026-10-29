@@ -95,6 +95,9 @@ final class EWBGN_Plugin {
 	public function action_links( $links ) {
 		$url = admin_url( 'admin.php?page=wc-settings&tab=ewbgn' );
 		array_unshift( $links, '<a href="' . esc_url( $url ) . '">' . esc_html__( 'Settings', 'plainclause-withdrawal-guarantee-notice' ) . '</a>' );
+		if ( ! function_exists( 'ewbgn_pro_is_active' ) ) {
+			$links[] = '<a href="' . esc_url( EWBGN_PRO_CHECKOUT ) . '" target="_blank" rel="noopener">' . esc_html__( 'Get Pro', 'plainclause-withdrawal-guarantee-notice' ) . '</a>';
+		}
 		return $links;
 	}
 }
