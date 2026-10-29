@@ -1,0 +1,24 @@
+.ewbgn-withdrawal { max-width: 640px; }
+.ewbgn-form .ewbgn-field { margin: 0 0 1em; }
+.ewbgn-form label { display: block; font-weight: 600; margin-bottom: .25em; }
+.ewbgn-form input[type="text"],
+.ewbgn-form input[type="email"],
+.ewbgn-form select,
+.ewbgn-form textarea { width: 100%; box-sizing: border-box; padding: .6em .75em; font-size: 1rem; line-height: 1.4; border: 1px solid rgba(0, 0, 0, .35); border-radius: 4px; }
+.ewbgn-form .ewbgn-button { padding: .7em 1.4em; font-size: 1rem; cursor: pointer; }
+.ewbgn-hint { display: block; font-size: .875em; opacity: .8; margin-top: .25em; }
+.ewbgn-hp { position: absolute !important; left: -9999px !important; height: 1px; overflow: hidden; }
+.ewbgn-errors { border-left: 4px solid #b32d2e; padding: .5em 1em; margin: 0 0 1em; background: rgba(179, 45, 46, .06); }
+.ewbgn-errors ul { margin: 0; padding-left: 1em; }
+.ewbgn-statement { width: 100%; border-collapse: collapse; margin: 0 0 1em; }
+.ewbgn-statement th, .ewbgn-statement td { text-align: left; padding: .4em .6em; border-bottom: 1px solid rgba(0, 0, 0, .1); vertical-align: top; }
+.ewbgn-statement th { width: 30%; }
+.ewbgn-receipt { border-left: 4px solid #00a32a; padding: .5em 1em; background: rgba(0, 163, 42, .06); }
+.ewbgn-footer-link, .ewbgn-footer-notice { text-align: center; font-size: .875em; margin: .5em 0; }
+.ewbgn-notice { margin: 1em 0; }
+.ewbgn-notice img { height: auto; max-width: 100%; }
+.ewbgn-notice-full img { width: 100%; max-width: 800px; }
+.ewbgn-dialog { padding: 0; border: 0; max-width: min(92vw, 820px); max-height: 92vh; overflow: auto; }
+.ewbgn-dialog img { display: block; width: 100%; height: auto; }
+.ewbgn-dialog::backdrop { background: rgba(0, 0, 0, .6); }
+.ewbgn-dialog-close { position: sticky; top: 0; float: right; font-size: 1.75em; line-height: 1; background: #fff; border: 0; padding: .2em .45em; cursor: pointer; }

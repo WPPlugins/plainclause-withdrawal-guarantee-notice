@@ -1,0 +1,553 @@
+# Copyright (C) 2026 Plainclause
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Plainclause Withdrawal & Guarantee Notice 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plainclause-withdrawal-guarantee-notice\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-25T15:10:46+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: plainclause-withdrawal-guarantee-notice\n"
+
+#. Plugin Name of the plugin
+#: plainclause-withdrawal-guarantee-notice.php
+msgid "Plainclause Withdrawal & Guarantee Notice"
+msgstr ""
+
+#. Description of the plugin
+#: plainclause-withdrawal-guarantee-notice.php
+msgid "Adds the online withdrawal function (\"withdraw from contract here\" + \"confirm withdrawal\" with an acknowledgement email) and displays the EU harmonised legal guarantee notice in your WooCommerce store."
+msgstr ""
+
+#. Author of the plugin
+#: plainclause-withdrawal-guarantee-notice.php
+msgid "Plainclause"
+msgstr ""
+
+#: includes/class-ewbgn-notice.php:68
+msgid "EU harmonised notice: legal guarantee of conformity of at least two years for goods"
+msgstr ""
+
+#: includes/class-ewbgn-notice.php:90
+msgid "Legal guarantee (EU)"
+msgstr ""
+
+#: includes/class-ewbgn-notice.php:153
+msgid "Close"
+msgstr ""
+
+#: includes/class-ewbgn-plugin.php:70
+msgid "Withdraw from contract"
+msgstr ""
+
+#: includes/class-ewbgn-plugin.php:86
+msgid "Plainclause Withdrawal & Guarantee Notice needs WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-ewbgn-plugin.php:97
+msgid "Settings"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:37
+#: includes/class-ewbgn-requests.php:39
+#: includes/class-ewbgn-requests.php:40
+msgid "Withdrawals"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:38
+#: includes/class-ewbgn-requests.php:41
+msgid "Withdrawal statement"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:42
+msgid "Search withdrawals"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:43
+msgid "No withdrawal statements yet."
+msgstr ""
+
+#. translators: 1: customer name, 2: order reference
+#: includes/class-ewbgn-requests.php:81
+#, php-format
+msgid "%1$s – order %2$s"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:121
+msgid "Statement"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:122
+#: includes/class-ewbgn-requests.php:217
+#: includes/class-ewbgn-withdrawal.php:477
+#: includes/class-ewbgn-withdrawal.php:564
+#: templates/emails/plain/ewbgn-admin-notice.php:17
+#: templates/emails/plain/ewbgn-customer-ack.php:20
+msgid "Order"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:123
+#: includes/class-ewbgn-requests.php:216
+#: includes/class-ewbgn-withdrawal.php:565
+#: templates/emails/plain/ewbgn-admin-notice.php:18
+#: templates/emails/plain/ewbgn-customer-ack.php:21
+msgid "Email"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:124
+#: includes/class-ewbgn-requests.php:220
+msgid "Submitted"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:125
+msgid "Within period"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:126
+msgid "Status"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:144
+msgid "not matched"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:155
+msgid "Yes"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:156
+msgid "No – check"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:157
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:162
+msgid "Processed"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:162
+msgid "New"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:181
+msgid "Mark processed"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:193
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:204
+msgid "Statement details"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:215
+#: includes/class-ewbgn-withdrawal.php:563
+#: templates/emails/plain/ewbgn-admin-notice.php:16
+#: templates/emails/plain/ewbgn-customer-ack.php:19
+msgid "Name"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:218
+#: includes/class-ewbgn-withdrawal.php:568
+#: templates/emails/plain/ewbgn-admin-notice.php:20
+#: templates/emails/plain/ewbgn-customer-ack.php:23
+msgid "Items"
+msgstr ""
+
+#: includes/class-ewbgn-requests.php:219
+msgid "Comment"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:91
+#: includes/class-ewbgn-settings.php:186
+msgid "Withdraw from contract here"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:101
+#: includes/class-ewbgn-settings.php:194
+msgid "Confirm withdrawal"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:124
+msgid "EU Withdrawal & Guarantee"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:137
+msgid "Online withdrawal function"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:139
+msgid "Lets consumers withdraw from an online contract with a labelled button, a short statement and a \"confirm withdrawal\" step, then emails them an acknowledgement of receipt with the content, date and time of their statement (Article 11a of Directive 2011/83/EU, applicable from 19 June 2026). This plugin is a tool, not legal advice: check the wording your country requires."
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:143
+#: includes/class-ewbgn-settings.php:242
+msgid "Enable"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:144
+msgid "Enable the online withdrawal function"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:150
+msgid "Withdrawal page"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:151
+msgid "Page that contains the [ewbgn_withdrawal_form] shortcode. Created automatically on activation."
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:159
+msgid "Withdrawal period (days)"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:160
+msgid "Used to show eligible orders and to flag late statements. Statements are always accepted and recorded."
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:171
+msgid "Period starts from"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:176
+msgid "Order completed date (falls back to the order date)"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:177
+msgid "Order date"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:179
+msgid "For goods the period usually starts on delivery; \"completed\" is the closest WooCommerce date."
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:183
+msgid "Button label"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:187
+msgid "Leave empty to use the translated default. Some countries prescribe exact wording."
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:191
+msgid "Confirmation label"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:195
+msgid "Leave empty to use the translated default."
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:199
+msgid "Where to show the button"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:200
+msgid "Link in the site footer"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:207
+msgid "Button on eligible orders in My Account"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:214
+msgid "Link in customer order emails"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:221
+msgid "Order matching"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:222
+msgid "Reject statements that do not match an order number and billing email (not recommended: a typo would block a valid withdrawal)"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:232
+msgid "Harmonised notice on the legal guarantee"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:234
+msgid "Since 27 September 2026 traders must inform consumers about the legal guarantee of conformity using the harmonised notice set out in Annex I of Commission Implementing Regulation (EU) 2025/1960. The notice must not be edited and must be shown in colour online. Save the official image for your language from the links below, upload it to the Media Library and select it here."
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:243
+msgid "Show the harmonised notice"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:249
+msgid "Notice image"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:254
+msgid "Display"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:259
+msgid "Thumbnail that opens the full notice"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:260
+msgid "Full notice"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:261
+msgid "Text link that opens the full notice"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:265
+msgid "Thumbnail width (px)"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:275
+msgid "Show on"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:281
+msgid "Product pages"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:282
+msgid "Cart"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:283
+msgid "Checkout"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:284
+msgid "Site footer (text link)"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:286
+msgid "You can also place it anywhere with the [ewbgn_guarantee_notice] shortcode."
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:293
+msgid "Data"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:298
+msgid "Uninstall"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:299
+msgid "Delete settings and recorded withdrawal statements when the plugin is deleted (keep them if you may need them as evidence)"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:343
+msgid "Select image"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:344
+msgid "Remove"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:361
+msgid "Official notice (Annex I)"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:377
+msgid "Open your language, scroll to Annex I, right-click the colour notice and save it. Source: © European Union, EUR-Lex."
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:403
+msgid "Select the harmonised notice image"
+msgstr ""
+
+#: includes/class-ewbgn-settings.php:404
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:202
+msgid "Your session expired. Please check your details and continue again."
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:212
+msgid "Your statement could not be processed."
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:231
+#: includes/class-ewbgn-withdrawal.php:236
+msgid "Your session expired. Please fill in the form again."
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:240
+msgid "Too many statements were sent from your connection. Please try again later or contact us by email."
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:246
+msgid "Your statement could not be saved. Please contact us by email."
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:267
+msgid "Please enter your name."
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:270
+msgid "Please enter a valid email address for your confirmation."
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:273
+msgid "Please enter your order number."
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:280
+msgid "We could not find an order with this number and email address. Please check both, or contact us by email."
+msgstr ""
+
+#. translators: 1: date and time, 2: statement ID
+#: includes/class-ewbgn-withdrawal.php:343
+#, php-format
+msgid "Withdrawal statement received on %1$s via the online withdrawal function (statement #%2$d)."
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:470
+msgid "Use this form to tell us that you withdraw from your contract. After you check your details, you will confirm your withdrawal and receive an acknowledgement by email."
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:472
+msgid "Your name"
+msgstr ""
+
+#. translators: 1: order number, 2: order date
+#: includes/class-ewbgn-withdrawal.php:484
+#, php-format
+msgid "Order #%1$s of %2$s"
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:490
+msgid "Order number"
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:495
+msgid "Email address for your confirmation"
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:497
+msgid "Use the email address of your order if you can."
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:500
+msgid "Only part of the order? List the items (optional)"
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:504
+msgid "Leave this field empty"
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:509
+msgid "Continue"
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:524
+msgid "Check your withdrawal statement"
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:525
+#: templates/emails/ewbgn-customer-ack.php:27
+#: templates/emails/plain/ewbgn-customer-ack.php:18
+msgid "I hereby withdraw from my contract for the following order:"
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:531
+msgid "Change my details"
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:544
+msgid "Your withdrawal statement has been received"
+msgstr ""
+
+#. translators: 1: date and time of submission, 2: email address
+#: includes/class-ewbgn-withdrawal.php:548
+#, php-format
+msgid "We received it on %1$s. An acknowledgement with its content has been sent to %2$s."
+msgstr ""
+
+#: includes/class-ewbgn-withdrawal.php:651
+msgid "You can withdraw from this contract online:"
+msgstr ""
+
+#: includes/emails/class-ewbgn-email-admin-notice.php:27
+#: includes/emails/class-ewbgn-email-admin-notice.php:57
+msgid "New withdrawal statement"
+msgstr ""
+
+#: includes/emails/class-ewbgn-email-admin-notice.php:28
+msgid "Sent to the shop when a consumer confirms a withdrawal."
+msgstr ""
+
+#: includes/emails/class-ewbgn-email-admin-notice.php:48
+msgid "[{site_title}] Withdrawal statement for order {order_number}"
+msgstr ""
+
+#: includes/emails/class-ewbgn-email-admin-notice.php:123
+msgid "Recipient(s)"
+msgstr ""
+
+#. translators: %s: admin email
+#: includes/emails/class-ewbgn-email-admin-notice.php:126
+#, php-format
+msgid "Comma separated. Defaults to %s."
+msgstr ""
+
+#: includes/emails/class-ewbgn-email-customer-ack.php:28
+msgid "Withdrawal acknowledgement"
+msgstr ""
+
+#: includes/emails/class-ewbgn-email-customer-ack.php:29
+msgid "Sent to the consumer right after they confirm a withdrawal. It contains the statement and the date and time it was submitted."
+msgstr ""
+
+#: includes/emails/class-ewbgn-email-customer-ack.php:45
+msgid "We received your withdrawal for order {order_number}"
+msgstr ""
+
+#: includes/emails/class-ewbgn-email-customer-ack.php:54
+msgid "Withdrawal received"
+msgstr ""
+
+#. translators: %s: date and time of submission
+#: templates/emails/ewbgn-admin-notice.php:19
+#: templates/emails/plain/ewbgn-admin-notice.php:15
+#, php-format
+msgid "A consumer confirmed a withdrawal on %s."
+msgstr ""
+
+#: templates/emails/ewbgn-admin-notice.php:26
+msgid "Open the order"
+msgstr ""
+
+#: templates/emails/ewbgn-admin-notice.php:28
+msgid "The order number and email did not match an order automatically. Please check it manually."
+msgstr ""
+
+#: templates/emails/ewbgn-admin-notice.php:33
+#: templates/emails/plain/ewbgn-admin-notice.php:23
+msgid "This statement arrived after the withdrawal period configured in the plugin. Check the delivery date before you reply."
+msgstr ""
+
+#. translators: %s: customer name
+#: templates/emails/ewbgn-customer-ack.php:18
+#: templates/emails/plain/ewbgn-customer-ack.php:15
+#, php-format
+msgid "Hello %s,"
+msgstr ""
+
+#. translators: %s: date and time of submission
+#: templates/emails/ewbgn-customer-ack.php:24
+#: templates/emails/plain/ewbgn-customer-ack.php:17
+#, php-format
+msgid "This confirms that we received your withdrawal statement on %s. Its content:"
+msgstr ""
+
+#: templates/emails/ewbgn-customer-ack.php:29
+#: templates/emails/plain/ewbgn-customer-ack.php:25
+msgid "We will contact you about the next steps, such as returning the goods and your refund."
+msgstr ""
