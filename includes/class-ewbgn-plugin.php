@@ -53,6 +53,7 @@ final class EWBGN_Plugin {
 		EWBGN_Notice::init();
 
 		add_filter( 'plugin_action_links_' . plugin_basename( EWBGN_FILE ), array( $this, 'action_links' ) );
+		add_filter( 'plugin_row_meta', array( $this, 'row_meta' ), 10, 2 );
 	}
 
 	/**
@@ -99,5 +100,19 @@ final class EWBGN_Plugin {
 			$links[] = '<a href="' . esc_url( EWBGN_PRO_CHECKOUT ) . '" target="_blank" rel="noopener">' . esc_html__( 'Get Pro', 'plainclause-withdrawal-guarantee-notice' ) . '</a>';
 		}
 		return $links;
+	}
+
+	/**
+	 * Rate link under the plugin description on the Plugins screen.
+	 *
+	 * @param array  $meta Row meta links.
+	 * @param string $file Plugin file.
+	 * @return array
+	 */
+	public function row_meta( $meta, $file ) {
+		if ( plugin_basename( EWBGN_FILE ) === $file ) {
+			$meta[] = '<a href="https://wordpress.org/support/plugin/plainclause-withdrawal-guarantee-notice/reviews/#new-post" target="_blank" rel="noopener">' . esc_html__( 'Rate this plugin', 'plainclause-withdrawal-guarantee-notice' ) . '</a>';
+		}
+		return $meta;
 	}
 }

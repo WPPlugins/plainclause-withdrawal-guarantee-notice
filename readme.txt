@@ -1,10 +1,10 @@
 === Plainclause EU Withdrawal Button & Legal Guarantee Notice for WooCommerce ===
 Contributors: plainclause
-Tags: withdrawal button, eu withdrawal, right of withdrawal, legal guarantee, guarantee notice
+Tags: withdrawal button, eu withdrawal, right of withdrawal, legal guarantee, widerrufsbutton
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -19,7 +19,7 @@ Two EU consumer-law changes now apply to most online shops that sell to consumer
 
 This plugin adds both to WooCommerce, with no external services and no tracking.
 
-The button goes by different names across the EU: *Widerrufsbutton* (German), *bouton de rétractation* (French), *herroepingsknop* (Dutch), *botón de desistimiento* (Spanish), *pulsante di recesso* (Italian). The labels are editable, so you can use the wording your country prescribes.
+The button goes by different names across the EU: *Widerrufsbutton* or *Widerruf-Button* for the Widerruf (German), *bouton de rétractation* (French), *herroepingsknop* (Dutch), *botón de desistimiento* (Spanish), *pulsante di recesso* (Italian). The labels are editable, so you can use the wording your country prescribes.
 
 = Why this one =
 
@@ -48,7 +48,18 @@ The button goes by different names across the EU: *Widerrufsbutton* (German), *b
 
 = Pro add-on (optional) =
 
-A separate paid add-on, sold through Freemius, bundles the 24 official notice images and shows each visitor the notice in their language, and adds CSV export of withdrawal statements. Everything in this plugin works without it.
+Everything in this plugin works without it. A separate paid add-on adds:
+
+* All 24 official legal guarantee notice images, bundled, with each visitor shown the notice in their language automatically.
+* CSV export of withdrawal statements.
+
+[Plainclause Withdrawal & Guarantee Notice Pro](https://checkout.freemius.com/plugin/42813/plan/74520/) costs from $29 a year for one site, or [$79 once for a lifetime licence](https://checkout.freemius.com/plugin/42813/plan/74520/?billing_cycle=lifetime), with a 30-day money-back guarantee. It is sold by Freemius, our reseller and merchant of record.
+
+= More from Plainclause =
+
+* [Plainclause Sequential Order Numbers for WooCommerce](https://wordpress.org/plugins/plainclause-order-numbers/): clean, gap-free order numbers with your own prefix.
+* [Plainclause Store Vacation & Holiday Mode for WooCommerce](https://wordpress.org/plugins/plainclause-store-hours-vacation/): vacation mode that pauses orders, keeps products visible and reopens on schedule.
+* [Plainclause Custom Order Status for WooCommerce](https://wordpress.org/plugins/plainclause-custom-order-status/): add your own order statuses with colours, emails and bulk actions.
 
 = Important =
 
@@ -102,6 +113,9 @@ The notice is an official image published by the European Union that must not be
 7. The full official notice opens in one click.
 
 == Changelog ==
+
+= 1.0.4 =
+* Listing update and a "Rate this plugin" link on the Plugins screen. No other changes.
 
 = 1.0.3 =
 * Listing update: clearer name and description, and a live preview on WordPress.org. No code changes.
